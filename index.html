@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The New World; American Eats – Menu</title>
+<style>
+  :root {
+    --color-bg: #f3f6f3;
+    --color-text: #1b2a2f;
+    --color-muted: #5b6a68;
+    --color-accent: #2f5d50;
+    --color-line: #cdd7d2;
+
+    --font-heading: "Iowan Old Style", Georgia, serif;
+    --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+
+    --size-base: 1.0625rem;
+    --size-small: 0.9rem;
+    --size-h1: clamp(2.25rem, 7vw, 3.5rem);
+    --size-h2: 1.75rem;
+    --size-h3: 1.15rem;
+
+    --space-s: 0.5rem;
+    --space-m: 1rem;
+    --space-l: 2rem;
+    --space-xl: 4rem;
+    --space-faq-gap: 5rem; /* extra space above the FAQ */
+    --max-width: 40rem;
+    --image-size: 7rem;
+    --image-ratio: 1 / 1;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font: var(--size-base) / 1.6 var(--font-body);
+  }
+  header, main { max-width: var(--max-width); margin: 0 auto; padding: 0 var(--space-m); }
+  h1, h2, h3 { font-family: var(--font-heading); font-weight: 600; line-height: 1.2; margin: 0; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+
+  
+  header { padding-top: var(--space-xl); padding-bottom: var(--space-l); }
+  h1 { font-size: var(--size-h1); letter-spacing: -0.02em; }
+  header p { margin: var(--space-s) 0 0; color: var(--color-muted); }
+
+  nav {
+    position: sticky;
+    top: 0;
+    background: var(--color-bg);
+    border-top: 1px solid var(--color-line);
+    border-bottom: 1px solid var(--color-line);
+    z-index: 1;
+  }
+  nav ul {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0 var(--space-m);
+    max-width: var(--max-width);
+    display: flex;
+    gap: var(--space-l);
+    overflow-x: auto;
+  }
+  nav a {
+    display: block;
+    padding: var(--space-m) 0;
+    text-decoration: none;
+    color: var(--color-muted);
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+  }
+  nav a:hover { color: var(--color-text); border-bottom-color: var(--color-accent); }
+
+
+  section { padding-top: var(--space-xl); }
+  h2 {
+    font-size: var(--size-h2);
+    color: var(--color-accent);
+    padding-bottom: var(--space-s);
+    border-bottom: 1px solid var(--color-text);
+  }
+  section > ul { list-style: none; margin: 0; padding: 0; }
+
+
+  section li {
+    display: grid;
+    grid-template-columns: var(--image-size) 1fr auto;
+    column-gap: var(--space-m);
+    align-items: start;
+    padding: var(--space-m) 0;
+    border-bottom: 1px solid var(--color-line);
+  }
+  section li img {
+    grid-row: 1 / span 2;
+    width: 100%;
+    aspect-ratio: var(--image-ratio);
+    object-fit: cover;
+    display: block;
+    background: var(--color-line); 
+  }
+  section h3 { font-size: var(--size-h3); }
+  .price { font-variant-numeric: tabular-nums; font-weight: 600; }
+  section li p {
+    grid-column: 2 / -1;
+    margin: 0.25rem 0 0;
+    color: var(--color-muted);
+    font-size: var(--size-small);
+    max-width: 34rem;
+  }
+
+  @media (max-width: 30rem) {
+    :root { --image-size: 5rem; }
+  }
+
+  #faq {
+    margin-top: var(--space-faq-gap);
+    border-top: 2px solid var(--color-text);
+  }
+  details { border-bottom: 1px solid var(--color-line); padding: var(--space-m) 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: var(--space-s) 0 0; color: var(--color-muted); }
+
+  footer { padding: var(--space-xl) 0; }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>The New World; American Eats</h1>
+  <p>Seasonal food, cooked simply. Prices in USD.</p>
+</header>
+
+<nav aria-label="Menu sections">
+  <ul>
+    <li><a href="#appetizers">Appetizers</a></li>
+    <li><a href="#entrees">Dinner entrees</a></li>
+    <li><a href="#desserts">Desserts</a></li>
+    <li><a href="#beverages">Beverages</a></li>
+  </ul>
+</nav>
+
+<main>
+  <!-- To add a photo, replace each img src with your file, e.g. src="images/beet-salad.jpg" -->
+  <section id="appetizers">
+    <h2>Appetizers</h2>
+    <ul>
+      <li>
+        <img src="loaded.webp" alt="Loaded Baked Potatoes">
+        <h3>Mini Loaded Baked Potatoes</h3>
+        <span class="price">$12</span>
+        <p>Baked potatoes imported from the Andes Mountain's of South America topped with cheddar cheese, bacon, and more.</p>
+      </li>
+      <li>
+        <img src="chips.jpg" alt="Chips with Queso Dip">
+        <h3>Chips and Queso Dip</h3>
+        <span class="price">$7</span>
+        <p>Our favorite appetizer, combing perfectly seasoned corn tortilla chips made of corn found in centeral Mexico with an amazing Queso dip made of fine French Cheese and plenty of spices.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="entrees">
+    <h2>Dinner entrees</h2>
+    <ul>
+      <li>
+        <img src="sausagepizza.jpg" alt="Pizza topped with Sausage">
+        <h3>Our Famous Sausage Pizza</h3>
+        <span class="price">$24</span>
+        <p>House made dough covered with a rich sauce made of basil and South American tomatoes topped by an amazing cheese mix and bison sausage hunted on the backs of Mongolian Horses.</p>
+      </li>
+      <li>
+        <img src="baconfrenchfries.jpg" alt="Loaded Bacon French Fries">
+        <h3>Loaded Bacon French Fries</h3>
+        <span class="price">$22</span>
+        <p>Sliced potatoes loaded with cheedar cheese, made with milk from cows imported from Europe, and pork bacon, made from pigs transfered from China.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="desserts">
+    <h2>Desserts</h2>
+    <ul>
+      <li>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Dark chocolate pot de crème">
+        <h3>Dark chocolate pot de crème</h3>
+        <span class="price">$9</span>
+        <p>Silky chocolate custard with sea salt and whipped cream. Gluten-free.</p>
+      </li>
+      <li>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Lemon olive oil cake">
+        <h3>Lemon olive oil cake</h3>
+        <span class="price">$8</span>
+        <p>Moist citrus cake served with fresh berries and crème fraîche.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="beverages">
+    <h2>Beverages</h2>
+    <ul>
+      <li>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="House lemonade">
+        <h3>House lemonade</h3>
+        <span class="price">$4</span>
+        <p>Fresh-squeezed lemon, lightly sweetened. Free refills.</p>
+      </li>
+      <li>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Cold brew coffee">
+        <h3>Cold brew coffee</h3>
+        <span class="price">$5</span>
+        <p>Slow-steeped for 18 hours. Served over ice, with or without oat milk.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="faq">
+    <h2>Frequently asked questions</h2>
+    <details>
+      <summary>Do you take reservations?</summary>
+      <p>Yes. Call us or book online for parties of any size. Walk-ins are welcome when tables are open.</p>
+    </details>
+    <details>
+      <summary>Can you accommodate food allergies?</summary>
+      <p>Yes. Tell your server about any allergy and the kitchen will adjust the dish or suggest a safe alternative.</p>
+    </details>
+    <details>
+      <summary>Do you offer vegetarian or gluten-free options?</summary>
+      <p>Yes. Look for the notes in each dish description, or ask your server for more choices.</p>
+    </details>
+    <details>
+      <summary>Is there parking?</summary>
+      <p>Free parking is available in the lot behind the restaurant.</p>
+    </details>
+  </section>
+</main>
+
+<footer></footer>
+
+</body>
+</html>
