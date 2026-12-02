@@ -96,6 +96,7 @@
     grid-row: 1 / span 2;
     width: 100%;
     aspect-ratio: var(--image-ratio);
+    border-radius: 25px;
     object-fit: cover;
     display: block;
     background: var(--color-line); 
