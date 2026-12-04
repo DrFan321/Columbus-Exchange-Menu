@@ -24,7 +24,7 @@
     --image-ratio: 1 / 1;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+  html {scroll-padding-top: 4.5rem; }
   body {
     margin: 0;
     background: var(--color-bg);
@@ -124,5 +124,3 @@
   details p { margin: var(--space-s) 0 0; color: var(--color-muted); }
 
   footer { padding: var(--space-xl) 0; }
-
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
